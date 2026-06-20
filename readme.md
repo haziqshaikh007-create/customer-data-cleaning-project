@@ -109,6 +109,7 @@ Interactive and static visualizations were created using:
 
 ## Key Insights
 
+* Converted data to Excel form as well
 * Identified the highest-selling products
 * Determined peak sales months
 * Revealed yearly sales growth patterns
@@ -123,18 +124,21 @@ Interactive and static visualizations were created using:
 project/
 │
 ├── data/
-│   ├── raw_sales_data.csv
-│   └── cleaned_sales_data.csv
+│   ├── messy_sales_dataset.csv
+│   └── messy_sales_dataset.xlsx
 │
 ├── notebooks/
 │   └── sales_analysis.ipynb
 │
 ├── images/
-│   ├── sales_timeline.png
+│   ├── Before.png
+|   ├── After.png
 │   ├── best_selling_products.png
 │   ├── monthly_sales.png
-│   └── yearly_sales.png
-│
+│   ├── Most expensive Products.png
+│   ├── Product Most sold.png
+|   └── yearly_sales.png
+|
 └── README.md
 ```
 
